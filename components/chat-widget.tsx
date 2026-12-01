@@ -101,7 +101,7 @@ function FormattedMessage({ content, isUser }: { content: string; isUser: boolea
 const starterMessages: ChatMessage[] = [
   {
     role: 'assistant',
-    content: 'Halo, saya asisten produk GROMAR. Mau cek harga, stok, atau daftar produk?',
+    content: 'Halo, saya asisten GROMAR. Mau tanya tentang belanja, kontrak B2B, pembayaran, pesanan, atau akunmu?',
   },
 ]
 
