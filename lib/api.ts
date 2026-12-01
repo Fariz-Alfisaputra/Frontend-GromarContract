@@ -79,7 +79,7 @@ export const cartApi = {
 // ── Orders ────────────────────────────────────────
 export const orderApi = {
   preview: (data: { shippingAddress: string; courierName: string; shippingCost: number }) => api.post('/orders/preview', data),
-  create: (data: { orderId: string }) => api.post('/orders', data),
+  create: (data: { notes?: string }) => api.post('/orders', data),
   getAll: () => api.get('/orders'),
   getById: (id: string) => api.get(`/orders/${id}`),
   getAllAdmin: () => api.get('/orders/all'),
