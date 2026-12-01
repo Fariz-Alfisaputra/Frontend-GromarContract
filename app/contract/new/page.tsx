@@ -124,7 +124,7 @@ function NewContractForm() {
   if (!user) return null
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-zinc-950 text-foreground flex flex-col">
+    <div className="min-h-screen bg-background bg-linear-to-b from-agro/15 via-background to-background text-foreground flex flex-col">
       <SiteHeader variant="solid-top" />
 
       <main className="flex-1 max-w-3xl w-full mx-auto px-4 sm:px-8 py-24 sm:py-28">
