@@ -1,0 +1,37 @@
+name: Gromar Frontend CI
+
+on:
+  pull_request:
+    branches: [Main]
+  push:
+    branches: [Main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build frontend
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Ambil kode repository
+        uses: actions/checkout@v4
+
+      - name: Siapkan pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Siapkan Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Pasang dependensi
+        run: pnpm install --frozen-lockfile
+
+      - name: Build aplikasi Next.js
+        run: pnpm build
